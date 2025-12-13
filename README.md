@@ -1,29 +1,15 @@
 # Hpylori-amr-caboverde
 
-Antimicrobial (Amoxicillin) Resistance Screening on over 200 *Helicobacter pylori* isolates from Cape Verde.
+Antimicrobial (amoxicillin) resistance screening in over 200
+Helicobacter pylori isolates from Cape Verde.
 
-This repository contains analysis scripts for screening beta-lactamase (TEM-1)
-and penicillin-binding protein (PBP) genes in *H. pylori* isolates.
-
-## Contents
-- `runBlast_TEM1.sh` – BLAST job script for searching TEM-1 beta-lactamase.
-- `TEM1_Hpylori.fa` – Reference TEM-1 gene sequence used to build the BLAST database.
-
-## Notes
-Genome assemblies and BLAST output files are not included because of file size.
-<<<<<<< HEAD
-# Hpylori-amr-caboverde
-Antimicrobial (Amoxicillin) Resistance Screening on over 200 Helicobacter Pylori Isolates from Cabo Verde for Final Year Dissertation. 
-=======
-# H. pylori AMR (Cape Verde Project)
-
-This repository contains analysis scripts for screening beta-lactamase (TEM-1) 
-and penicillin-binding protein (PBP) genes in Helicobacter pylori isolates.
+This repository contains scripts used to screen for beta-lactamase
+(TEM-1) genes and will later include penicillin-binding protein (PBP)
+gene analysis.
 
 ## Contents
-- `runBlast_TEM1.sh` – BLAST job script for searching TEM-1 beta-lactamase.
-- `TEM1_Hpylori.fa` – Reference gene sequence used to build the BLAST database.
+- runBlast_TEM1.sh – SLURM BLAST job script for TEM-1 screening
+- TEM1_Hpylori.fa – Reference TEM-1 beta-lactamase sequence
 
 ## Notes
-Genome assemblies and BLAST output files are not included because of file size.
->>>>>>> 5a8a280 (Add TEM-1 BLAST script and reference sequence)
+Genome assemblies and BLAST output files are not included due to file size.
