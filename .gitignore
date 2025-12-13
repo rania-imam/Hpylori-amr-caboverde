@@ -1,0 +1,36 @@
+# Ignore large sequence files
+*.fa
+*.fasta
+*.fastq
+
+# Ignore BLAST databases
+*.nsq
+*.nin
+*.nhr
+*.ndb
+*.not
+*.ntf
+*.nto
+*.njs
+
+# Ignore BLAST output
+*_blastn.txt
+
+# Ignore large BLAST outputs and databases
+*.n*
+*_blastn.txt
+*.log
+*.out
+*.err
+
+# Keep scripts and documentation
+!*.sh
+!*.fa
+!README.md
+!.gitignore
+# Allow these files
+!TEM1_Hpylori.fa
+!.gitignore
+!README.md
+!*.sh
+!*.py
